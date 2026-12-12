@@ -48,4 +48,12 @@
             android:orientation="vertical"
             android:padding="14dp" />
     </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:text="© 2026 Quiddre (LZM). All Rights Reserved.\n本软件为 Quiddre 生态系统的一部分，遵循开源协议，30年不闭源。"
+        android:textColor="#8A8A8A"
+        android:textSize="11sp" />
 </LinearLayout>
